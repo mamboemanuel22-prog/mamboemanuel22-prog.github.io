@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Emmanuel Mambo | Personal Portfolio</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">EM<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn" class="theme-btn"
+                aria-label="Toggle dark and light mode">
+                🌙
+            </button>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Emmanuel Mambo</span></h1>
+
+            <h2>Computer Security and Forensics Student</h2>
+
+            <p>
+                I am a motivated student interested in computer
+                technology, cybersecurity, digital forensics and
+                web development. I enjoy learning new technologies
+                and developing solutions to technological challenges.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    My name is Emmanuel Mambo. I am a Computer
+                    Security and Forensics student with an interest
+                    in information technology, computer networks,
+                    cybersecurity and digital investigations.
+                </p>
+
+                <p>
+                    My goal is to develop practical technical skills
+                    and become a professional in the field of
+                    computer security and digital forensics.
+                </p>
+
+                <h3>Education</h3>
+
+                <p>
+                    <strong>Course:</strong>
+                    Computer Security and Forensics
+                </p>
+
+                <p>
+                    <strong>Institution:</strong>
+                    Jaramogi Oginga Odinga University of Science
+                    and Technology (JOOUST)
+                </p>
+
+                <h3>My Skills</h3>
+
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Computer Networking</span>
+                    <span>Linux</span>
+                    <span>Cybersecurity Fundamentals</span>
+                    <span>Digital Forensics</span>
+                    <span>Database Fundamentals</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="section-description">
+            Below are some of my academic and practical projects.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal website developed using
+                    HTML, CSS and JavaScript to showcase my
+                    education, skills and projects.
+                </p>
+
+                <span class="project-tag">HTML / CSS / JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Computer Security Project</h3>
+
+                <p>
+                    An academic project focused on understanding
+                    computer security principles, digital safety
+                    and protection of information systems.
+                </p>
+
+                <span class="project-tag">Cybersecurity</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Group Project</h3>
+
+                <p>
+                    This section presents my group academic project.
+                    Click the link below to view the project.
+                </p>
+
+                <!-- Replace # with your actual group project URL -->
+                <a href="https://github.com/YOUR-USERNAME/YOUR-GROUP-PROJECT"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                    View Group Project →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="section-description">
+            Feel free to contact me for academic discussions,
+            collaboration and professional opportunities.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+
+                <p>
+                    Email:
+                    <a href="mailto:mamboemanuel22@gmail.com">
+                        mamboemanuel22@gmail.com.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/YOUR-USERNAME"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My GitHub Profile
+                    </a>
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        My LinkedIn Profile
+                    </a>
+                </p>
+            </div>
+
+            <!-- Contact form -->
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                        rows="5"
+                        placeholder="Write your message"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+                <p id="formStatus" role="status"
+                    aria-live="polite"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Emmanuel Mambo.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed and Developed using HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <!-- Link external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
